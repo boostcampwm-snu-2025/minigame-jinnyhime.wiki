@@ -1,5 +1,4 @@
 # 🦖 Personal Dino Game – 개인 프로젝트 위키
----
 
 ## 📌 페이지 구성
 
